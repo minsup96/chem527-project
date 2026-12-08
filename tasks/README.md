@@ -26,6 +26,7 @@ Newest first. Change the link to `archive/NNN-slug.md` when a task moves.
 
 | Number | Task | Status | Due |
 |---|---|---|---|
+| 009 | [Write the conclusion and make the visual summary](archive/009-conclusion-and-visual-summary.md) | done | 2026-12-09 |
 | 008 | [A skill for R and its bootstrap interval](archive/008-skill-r-interval.md) | done | 2026-12-09 |
 | 007 | [Check that the replicates are independent](archive/007-check-replicate-independence.md) | done | 2026-12-09 |
 | 006 | [Add the interpretation sentences to analysis.ipynb](archive/006-add-interpretation-sentences.md) | done | 2026-11-22 |
